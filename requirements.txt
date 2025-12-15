@@ -1,0 +1,5 @@
+streamlit
+google-generativeai
+pymupdf  # para PDF (mais robusto que antes)
+docx2txt
+python-docx
